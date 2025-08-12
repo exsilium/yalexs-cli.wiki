@@ -46,3 +46,14 @@ Seed the settings with access tokens
 - `./yalexs-cli.py lock-ble [--index <INDEX> | --serial <SERIAL>]`
 - `./yalexs-cli.py unlock-ble [--index <INDEX> | --serial <SERIAL>]`
 - `./yalexs-cli.py passive-ble [--index <INDEX> | --serial <SERIAL>]`
+
+# Planned integrations [TODO]
+Personally motivated to achieve the following
+
+### Integration with Ubiquiti Access
+A small Raspberry Pi 2 W setup that can be integrated to and powered from Ubiquiti's [UA-Hub-Door](https://techspecs.ui.com/unifi/door-access/ua-hub-door).
+
+### Integration with Homebridge
+The same Raspberry Pi 2 W can be potentially be controlled via Wifi interface, creating integration point with HomeKit and [Homebridge](https://homebridge.io). There are pre-existing plugins that can be potentially be used:
+- [homebridge-http-lock-mechanism](https://github.com/phenotypic/homebridge-http-lock-mechanism)
+- [homebridge-http-battery-soc](https://github.com/PR77/homebridge-http-battery-soc)
